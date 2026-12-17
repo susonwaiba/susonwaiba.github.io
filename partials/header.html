@@ -1,26 +1,44 @@
 {% from "components/icon/icon.html" import icon %}
 {% set site = json("data/site.json") %}
-<header id="site-header" class="border-b border-border">
-  <div class="mx-auto flex max-w-4xl items-center gap-4 px-4 py-3">
-    <a href="/" class="font-semibold text-foreground shrink-0" aria-label="Home">{{ site.name }}</a>
-    <nav class="navigation-menu" aria-label="Main" data-navigation-menu>
-      <ul class="navigation-menu-list">
-        {% for item in site.nav %}
-        <li class="navigation-menu-item">
-          <a
-            href="{{ item.href }}"
-            class="navigation-menu-link"
-            {% if item.external %}target="_blank" rel="noopener noreferrer"{% endif %}
-            {% if url == item.href or (item.href != '/' and url and url.startsWith(item.href)) %} aria-current="page"{% endif %}
-          >{{ item.title }}{% if item.external %}<span class="sr-only"> (opens in new tab)</span>{% endif %}</a>
-        </li>
-        {% endfor %}
+{% macro nav_items(nav, current, link_class="") %}
+{% for item in nav %}
+<li class="navigation-menu-item">
+  <a
+    href="{{ item.href }}"
+    class="navigation-menu-link {{ link_class }}"
+    {% if item.external %}target="_blank" rel="noopener noreferrer"{% endif %}
+    {% if current == item.href or (item.href != '/' and current and current.startsWith(item.href)) %} aria-current="page"{% endif %}
+  >{{ item.title }}{% if item.external %}<span class="sr-only"> (opens in new tab)</span>{% endif %}</a>
+</li>
+{% endfor %}
+{% endmacro %}
+<header id="site-header" class="collapsible border-b border-border" data-collapsible>
+  <div class="mx-auto flex w-full max-w-4xl items-center gap-2 px-4 py-3 sm:gap-4">
+    <a href="/" class="shrink-0 font-semibold text-foreground" aria-label="Home">{{ site.name }}</a>
+
+    <nav class="navigation-menu hidden md:flex" aria-label="Main (wide screens)" data-navigation-menu>
+      <ul class="navigation-menu-list flex-wrap justify-start">
+        {{ nav_items(site.nav, url) }}
       </ul>
     </nav>
-    <button type="button" id="site-main-theme-switcher" class="btn btn-ghost btn-icon ml-auto shrink-0" data-theme-toggle aria-pressed="false" title="Toggle light and dark theme" hx-preserve="true">
-      <span class="dark:hidden">{{ icon("sun") }}</span>
-      <span class="hidden dark:inline">{{ icon("moon") }}</span>
-      <span class="sr-only">Theme: <span data-theme-label>light</span></span>
-    </button>
+
+    <div class="ml-auto flex shrink-0 items-center gap-1">
+      <button type="button" class="btn btn-ghost btn-icon md:hidden" data-collapsible-trigger aria-expanded="false" aria-label="Open navigation menu" title="Menu">
+        {{ icon("menu") }}
+      </button>
+      <button type="button" id="site-main-theme-switcher" class="btn btn-ghost btn-icon" data-theme-toggle aria-pressed="false" title="Toggle light and dark theme" hx-preserve="true">
+        <span class="dark:hidden">{{ icon("sun") }}</span>
+        <span class="hidden dark:inline">{{ icon("moon") }}</span>
+        <span class="sr-only">Theme: <span data-theme-label>light</span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="collapsible-content border-t border-border px-4 py-3 md:hidden" data-collapsible-content hidden>
+    <nav class="navigation-menu navigation-menu-vertical mx-auto max-w-4xl text-center" aria-label="Main (small screens)" data-navigation-menu>
+      <ul class="navigation-menu-list">
+        {{ nav_items(site.nav, url, "justify-center text-center") }}
+      </ul>
+    </nav>
   </div>
 </header>

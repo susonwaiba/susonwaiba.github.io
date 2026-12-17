@@ -38,7 +38,7 @@
     <p class="mt-1 text-muted-foreground">A running log of what I learned, built, and moved toward over the years.</p>
   </div>
 
-  <ol class="timeline timeline-alternate w-full">
+  <ol class="timeline timeline-alternate w-full max-sm:[--timeline-opposite:2.5rem]">
     {% for item in about.timeline %}
     <li class="timeline-item">
       <span class="timeline-marker{% if loop.last %} timeline-marker-primary{% endif %}"></span>
