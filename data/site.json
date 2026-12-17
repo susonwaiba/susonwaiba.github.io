@@ -1,0 +1,34 @@
+{
+  "name": "Suson Waiba",
+  "title": "Suson Waiba",
+  "description": "Software developer writing quality software solutions.",
+  "nav": [
+    {
+      "title": "About",
+      "href": "/about"
+    },
+    {
+      "title": "Blog",
+      "href": "/blog"
+    },
+    {
+      "title": "htmx-ui",
+      "href": "https://susonwaiba.github.io/htmx-ui/",
+      "external": true
+    }
+  ],
+  "socials": [
+    {
+      "title": "Github",
+      "href": "https://github.com/susonwaiba"
+    },
+    {
+      "title": "Linkedin",
+      "href": "https://www.linkedin.com/in/susonwaiba"
+    },
+    {
+      "title": "Twitter",
+      "href": "https://twitter.com/susonwaiba"
+    }
+  ]
+}

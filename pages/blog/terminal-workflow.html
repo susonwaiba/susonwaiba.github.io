@@ -1,0 +1,89 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Terminal Workflow · {{ super() }}{% endblock %}
+
+{% block content %}
+<article>
+  <header class="mb-8 border-b border-border pb-8">
+    <a href="/blog" class="btn btn-ghost btn-sm mb-4 -ml-3">← Back to blog</a>
+    <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Terminal Workflow</h1>
+    <div class="mt-3 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+      <span>2024-02-23</span>
+      <span aria-hidden="true">·</span>
+      <span>3 min read</span>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge badge-secondary">Terminal</span>
+      <span class="badge badge-secondary">Linux</span>
+    </div>
+  </header>
+
+  <div class="prose max-w-none">
+    <p>Over the years, I have always wanted separate terminal window instance other then code editor. Maybe to run few commands or maybe to tail logs so that I know what error is being thrown. Now I mostly live in terminal and a browser. I just need internet and with default tools I can work from anywhere and everywhere. Programmers dream came true.</p>
+
+    <h2>The problem</h2>
+    <p>I am not neat picking on anything, but everything is heavy and slow. Like from programming language to code editor to operating system to device itself. Everything is heavy. I don't want to see 3GB usages in 4GB machine, I don't want to see 6 to 8GB usages in 16GB machine, I don't want to see huge storage usages, its useless.</p>
+
+    <h2>What I want</h2>
+    <p>I want everything to be less heavy, fast and accessible from everywhere. Programming language will be another topic to write about later. For code editor I started exploring Neovim and loved it. Now I am full time neovim user. For operating system I use arch most of time otherwise macos sometimes windows with wsl2. For server instances I prefer Ubuntu LTS. And I use nix as well. For device I use light laptop connected to external monitors but if you need resource then ssh into remote machine. I already own relatively powerful desktop, I would use it to host myself. Other time I would like to use remote powerful VMs, if someone else is paying for it due to work.</p>
+    <p>I need some way to move around easily and work on different systems.</p>
+
+    <h2>Basic requirements</h2>
+
+    <h3>Terminal emulator</h3>
+    <ul>
+      <li>kitty</li>
+      <li>WezTerm</li>
+    </ul>
+
+    <h3>Fonts</h3>
+    <ul>
+      <li>otf-cascadia-code-nerd mono</li>
+    </ul>
+
+    <h3>Tmux - Terminal multiplexer</h3>
+    <ul>
+      <li>Multi panel and window</li>
+      <li>Key remap</li>
+      <li>Theme</li>
+      <li>Distraction free full screen window</li>
+      <li>Bottom panel with window name and date time</li>
+      <li>Save instance even after network disconnect during remote development</li>
+    </ul>
+
+    <h3>TUI applications</h3>
+    <ul>
+      <li>neofetch</li>
+      <li>htop</li>
+      <li>vim</li>
+      <li>neovim</li>
+      <li>git</li>
+      <li>lazygit</li>
+      <li>lf</li>
+      <li>docker</li>
+      <li>glow and many more...</li>
+    </ul>
+
+    <h3>Text editor and remote development</h3>
+    <ul>
+      <li>ssh</li>
+      <li>neovim</li>
+    </ul>
+
+    <h2>my-bash-jazz</h2>
+    <p><a href="https://github.com/susonwaiba/my-bash-jazz" target="_blank" rel="noopener noreferrer">https://github.com/susonwaiba/my-bash-jazz</a></p>
+
+    <ul>
+      <li>my-tmux-session</li>
+    </ul>
+    <p><a href="https://asciinema.org/a/588405" target="_blank" rel="noopener noreferrer"><img src="https://asciinema.org/a/588405.svg" alt="asciicast demo for my-tmux-session" /></a></p>
+
+    <ul>
+      <li>my-ssh</li>
+    </ul>
+    <p><a href="https://asciinema.org/a/588404" target="_blank" rel="noopener noreferrer"><img src="https://asciinema.org/a/588404.svg" alt="asciicast demo for my-ssh" /></a></p>
+
+    <p>All my config are in github repository: <a href="https://github.com/susonwaiba/.dotfiles" target="_blank" rel="noopener noreferrer">https://github.com/susonwaiba/.dotfiles</a></p>
+  </div>
+</article>
+{% endblock %}

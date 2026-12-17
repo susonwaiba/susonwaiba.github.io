@@ -1,17 +1,19 @@
 {
   "name": "susonwaiba",
-  "version": "0.1.0",
-  "description": "",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "watch": "npx tailwindcss -i ./style.css -o ./static/style.css --watch",
-    "build": "npx tailwindcss -i ./style.css -o ./static/style.css",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "htmx-ui dev",
+    "build": "htmx-ui build",
+    "preview": "htmx-ui preview"
   },
-  "author": "",
-  "license": "ISC",
+  "dependencies": {
+    "htmx-ui": "^0.3.1",
+    "htmx.org": "^4.0.2"
+  },
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.10",
-    "daisyui": "^4.6.1",
-    "tailwindcss": "^3.4.1"
+    "bun-plugin-tailwind": "^0.1.2",
+    "htmx-ui-engine": "^0.3.1",
+    "tailwindcss": "^4.3.5"
   }
 }

@@ -1,0 +1,56 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}About · {{ super() }}{% endblock %}
+
+{% block content %}
+{% set site = json("data/site.json") %}
+{% set about = json("data/about.json") %}
+
+<section class="mb-12">
+  <div class="card">
+    <div class="card-content p-6 sm:p-8">
+      <div class="flex flex-col items-center gap-6 sm:flex-row sm:items-start">
+        <img src="/profile.jpeg" alt="Portrait of {{ site.name }}" class="h-28 w-28 rounded-full border border-border object-cover" />
+        <div class="text-center sm:text-left">
+          <h1 class="text-3xl font-bold tracking-tight">{{ site.name }}</h1>
+          <p class="mt-1 text-muted-foreground">susonwaiba@gmail.com</p>
+          <div class="mt-4 flex flex-wrap justify-center gap-2 sm:justify-start">
+            {% for social in site.socials %}
+            <a class="btn btn-outline btn-sm" href="{{ social.href }}" target="_blank" rel="noopener noreferrer">{{ social.title }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mb-12">
+  <h2 class="mb-4 text-2xl font-semibold tracking-tight">About</h2>
+  <div class="prose max-w-none text-foreground">
+    {{ about.intro | safe }}
+  </div>
+</section>
+
+<section>
+  <div class="mb-6">
+    <h2 class="text-2xl font-semibold tracking-tight">My software development exploration timeline</h2>
+    <p class="mt-1 text-muted-foreground">A running log of what I learned, built, and moved toward over the years.</p>
+  </div>
+
+  <ol class="timeline timeline-alternate w-full">
+    {% for item in about.timeline %}
+    <li class="timeline-item">
+      <span class="timeline-marker{% if loop.last %} timeline-marker-primary{% endif %}"></span>
+      <div class="timeline-content">
+        <h3 class="timeline-title">{{ item.title }}</h3>
+        <div class="prose prose-sm mt-2 max-w-none text-muted-foreground [&_strong]:text-foreground">
+          {{ item.text | safe }}
+        </div>
+      </div>
+      <time class="timeline-opposite" datetime="{{ item.year }}">{{ item.year }}</time>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}

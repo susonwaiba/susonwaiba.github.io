@@ -1,0 +1,26 @@
+{% from "components/icon/icon.html" import icon %}
+{% set site = json("data/site.json") %}
+<header id="site-header" class="border-b border-border">
+  <div class="mx-auto flex max-w-4xl items-center gap-4 px-4 py-3">
+    <a href="/" class="font-semibold text-foreground shrink-0" aria-label="Home">{{ site.name }}</a>
+    <nav class="navigation-menu" aria-label="Main" data-navigation-menu>
+      <ul class="navigation-menu-list">
+        {% for item in site.nav %}
+        <li class="navigation-menu-item">
+          <a
+            href="{{ item.href }}"
+            class="navigation-menu-link"
+            {% if item.external %}target="_blank" rel="noopener noreferrer"{% endif %}
+            {% if url == item.href or (item.href != '/' and url and url.startsWith(item.href)) %} aria-current="page"{% endif %}
+          >{{ item.title }}{% if item.external %}<span class="sr-only"> (opens in new tab)</span>{% endif %}</a>
+        </li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <button type="button" id="site-main-theme-switcher" class="btn btn-ghost btn-icon ml-auto shrink-0" data-theme-toggle aria-pressed="false" title="Toggle light and dark theme" hx-preserve="true">
+      <span class="dark:hidden">{{ icon("sun") }}</span>
+      <span class="hidden dark:inline">{{ icon("moon") }}</span>
+      <span class="sr-only">Theme: <span data-theme-label>light</span></span>
+    </button>
+  </div>
+</header>

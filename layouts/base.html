@@ -1,0 +1,45 @@
+{# Every page extends this. asset() makes paths relative to the page, so the
+   bundler finds app.ts from any depth. #}
+{% set site = json("data/site.json") %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% block title %}{{ site.name }}{% endblock %}</title>
+    <meta name="description" content="{{ site.description }}" />
+    <meta name="author" content="{{ site.name }}" />
+    <meta name="keywords" content="Suson Waiba, software developer, web developer, TypeScript, JavaScript, React, HTMX, Tailwind CSS, Bun, Rust, PostgreSQL, Prisma, AI, LLM, DevOps" />
+
+    <meta name="p:domain_verify" content="d982a6d828584d0f82bdadb4674b1fe7" />
+
+    <meta property="og:url" content="https://susonwaiba.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ site.name }}" />
+    <meta property="og:description" content="{{ site.description }}" />
+    <meta property="og:image" content="https://susonwaiba.github.io/screenshot.png" />
+
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet" />
+    <script>
+      // Apply the stored theme before first paint (htmx-ui/theme takes over once app.ts loads).
+      (() => {
+        const stored = localStorage.getItem("theme");
+        const dark = stored ? stored === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script>
+    <script type="module" src="{{ asset('app.ts') }}"></script>
+  </head>
+  <body hx-boost:inherited="true" class="min-h-dvh bg-background text-foreground antialiased flex flex-col">
+    {% include "partials/header.html" %}
+    <main class="mx-auto w-full max-w-4xl flex-1 px-4 py-12">
+      {% block content %}{% endblock %}
+    </main>
+    {% include "partials/footer.html" %}
+  </body>
+</html>

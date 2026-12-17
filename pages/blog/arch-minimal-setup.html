@@ -1,0 +1,108 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Arch Minimal Setup · {{ super() }}{% endblock %}
+
+{% block content %}
+<article>
+  <header class="mb-8 border-b border-border pb-8">
+    <a href="/blog" class="btn btn-ghost btn-sm mb-4 -ml-3">← Back to blog</a>
+    <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Arch minimal setup</h1>
+    <div class="mt-3 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+      <span>2023-01-18</span>
+      <span aria-hidden="true">·</span>
+      <span>4 min read</span>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge badge-secondary">Linux</span>
+    </div>
+  </header>
+
+  <div class="prose max-w-none">
+    <p>While distro hopping, you stumble on Arch and you stick with arch. When I moved from <strong>Window</strong> to <strong>Linux</strong> few years ago, I saw significant less memory usage and overall responsive system with same hardware. While moving from <strong>Ubuntu</strong> to <strong>Arch</strong>, I saw similar difference. Ubuntu is not that bloated but I just don't want to use snapd for packages. Arch Package Repository and Arch User Package Repository is another reason to love Arch.</p>
+
+    <h2>How I setup my Arch?</h2>
+    <p>Arch doesn't have GUI installation, working with manual terminal based installation is hard work. <code>archinstall</code> python tool is very useful for initial setup. It can install all desktop environment with all the dependencies. I usually go with <strong>AwesomeWM</strong> as it has minimal footprint. Then I install basic packages like <strong>Vim</strong>, <strong>Firefox</strong> and <strong>ansible</strong>. I have ansible setup for automatic packages installation. Then I login to Github using Firefox and download zip package of my ansible config repository. Then with single setup command, ansible will dcrypt and restore my secrets like pem files, start installation of packages and clone all my configs from private github repositories. I manage all my configs in their own repositories and push clean changes. I also have parallel ansible setup for Ubuntu.</p>
+
+    <h2>Basic packages</h2>
+    <ul>
+      <li>alacritty</li>
+      <li>kitty</li>
+      <li>lxappearance</li>
+      <li>pavucontrol</li>
+      <li>arandr</li>
+      <li>zip unzip</li>
+      <li>openssh</li>
+      <li>git</li>
+      <li>htop</li>
+      <li>neofetch</li>
+      <li>vim</li>
+      <li>yay</li>
+      <li>bob-bin to manage neovim + <code>ripgrep</code>, <code>fd</code> and <code>xclip</code></li>
+      <li>tmux</li>
+      <li>lazygit</li>
+      <li>lf</li>
+      <li>pcmanfm</li>
+    </ul>
+
+    <h2>Keybinding</h2>
+    <p><strong>AwesomeWM</strong> comes with predefined vim-motion keys.</p>
+
+    <h2>Package manager</h2>
+    <p>I like <code>pacman</code>.</p>
+    <p>Similarly, <code>yay</code> is then obiously choice as it has almost same flags.</p>
+
+    <h2>Fonts</h2>
+    <ul>
+      <li>noto-fonts</li>
+      <li>noto-fonts-emoji</li>
+      <li>noto-fonts-extra</li>
+      <li>otf-cascadia-code-nerd for terminal and neovim</li>
+    </ul>
+
+    <h2>Window manager</h2>
+    <p><strong>AwesomeWM</strong> with X server. Lua configuration. Dynamic tiling window manager.</p>
+    <p>GTK and theme.</p>
+    <ul>
+      <li>pcmanfm and lf</li>
+      <li>pavucontrol</li>
+      <li>htop</li>
+    </ul>
+
+    <h2>Start menu</h2>
+    <ul>
+      <li>dmenu</li>
+    </ul>
+
+    <h2>Panel widgets</h2>
+    <p><strong>awesome-wm-widgets</strong></p>
+    <ul>
+      <li>Clock widget</li>
+      <li>Date and Calender popup widget</li>
+      <li>Network usage widget</li>
+    </ul>
+
+    <h2>Multi monitor setup</h2>
+    <p><code>arandr</code> for GUI client to manage monitor position.</p>
+
+    <h2>Terminal</h2>
+    <ul>
+      <li>kitty supports font ligatures</li>
+      <li>alacritty</li>
+    </ul>
+
+    <h2>Browser</h2>
+    <ul>
+      <li>Firefox</li>
+      <li>Chrome</li>
+    </ul>
+
+    <h2>Notes</h2>
+    <p><strong>Neovim</strong> is my choice for editor so, I have keybindings to setup wiki using markdown text files. I have <code>~/wiki</code> dir setup for markdown files and hosted via private github repo. With neovim I have setup scratchpad, new note, search notes via telescope and even diary notes create keybinding to create new file.</p>
+
+    <h2>Docker</h2>
+    <p>As a software developer, I use docker for most of the stateful services setup and development. Along with docker, I also setup language compilers and interpertrs for some languages that I work daily.</p>
+
+    <p>All my config are in github repository: <a href="https://github.com/susonwaiba/.dotfiles" target="_blank" rel="noopener noreferrer">https://github.com/susonwaiba/.dotfiles</a></p>
+  </div>
+</article>
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+{% set site = json("data/site.json") %}
+<section class="flex flex-col items-center justify-center py-12 text-center">
+  <div class="mb-8">
+    <img src="/logo.svg" alt="{{ site.name }} logo" class="mx-auto h-28 w-28" />
+  </div>
+  <h1 class="mb-4 text-3xl font-bold tracking-tight md:text-5xl">
+    Hi, I am <span class="text-primary">{{ site.name }}</span>.
+  </h1>
+  <p class="mb-8 max-w-2xl text-lg text-muted-foreground">
+    Software developer writing quality software solutions.
+  </p>
+  <div class="flex flex-wrap items-center justify-center gap-3">
+    {% for social in site.socials %}
+    <a class="btn btn-outline" href="{{ social.href }}" target="_blank" rel="noopener noreferrer">
+      {{ social.title }}
+    </a>
+    {% endfor %}
+  </div>
+  <p class="mt-8 text-sm text-muted-foreground">
+    I am usually occupied but open to hire — reach out on LinkedIn for a chat.
+  </p>
+</section>
+
+<section class="mt-8 border-t border-border pt-12">
+  <div class="mb-8 flex items-end justify-between gap-4">
+    <div>
+      <h2 class="text-2xl font-semibold tracking-tight">Recent posts</h2>
+      <p class="mt-1 text-muted-foreground">Notes on tooling, workflow, and experiments.</p>
+    </div>
+    <a href="/blog" class="btn btn-ghost btn-sm">View all</a>
+  </div>
+
+  {% set posts = [
+    {
+      "title": "Terminal Workflow",
+      "description": "Over the years, I have always wanted separate terminal window instance other then code editor. Maybe to run few commands or maybe to tail logs so that I know what error is being thrown. Now I mostly live in terminal and a browser.",
+      "date": "2024-02-23",
+      "readingTime": "3 min read",
+      "href": "/blog/terminal-workflow",
+      "tags": ["Terminal", "Linux"]
+    },
+    {
+      "title": "Neovim as PDE",
+      "description": "A practical Neovim setup focused on speed, sensible defaults, and a workflow that stays out of the way.",
+      "date": "2023-02-22",
+      "readingTime": "4 min read",
+      "href": "/blog/neovim-pde",
+      "tags": ["Neovim", "Linux"]
+    }
+  ] %}
+
+  <div class="grid gap-4">
+    {% for post in posts %}
+    <article class="card">
+      <div class="card-header">
+        <div class="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+          <span>{{ post.date }}</span>
+          <span aria-hidden="true">·</span>
+          <span>{{ post.readingTime }}</span>
+        </div>
+        <h3 class="card-title text-xl">
+          <a class="hover:underline" href="{{ post.href }}">{{ post.title }}</a>
+        </h3>
+        <p class="card-description">{{ post.description }}</p>
+      </div>
+      <div class="card-content">
+        <div class="flex flex-wrap gap-2">
+          {% for tag in post.tags %}
+          <span class="badge badge-secondary">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-outline btn-sm" href="{{ post.href }}">Read more</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

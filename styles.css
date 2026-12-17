@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "htmx-ui/styles.css";
+
+/* Scan this project's templates and scripts for class names */
+@source "./";
+
+/* Theme overrides (match old site) */
+:root {
+  --primary: #f44335;
+  --primary-foreground: #ffffff;
+}
+
+.dark {
+  --primary: #f44335;
+  --primary-foreground: #ffffff;
+}
+
+body {
+  font-family: "Fira Code", monospace;
+}

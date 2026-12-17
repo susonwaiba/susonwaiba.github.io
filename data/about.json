@@ -1,0 +1,95 @@
+{
+  "intro": "<p>These days my work splits three ways: back and front end engineering with HTMX and Bun,\nsystems and AI integration where large language models are treated as infrastructure rather\nthan a chat box, and open source tooling.</p>\n<p>The thread running through all of it is verification. If a model or a human writes the code,\nsomething machine-checkable should be able to say whether it actually works.</p>\n<p>Mostly TypeScript, Bun and Rust. PostgreSQL with pgvector, Redis, and Docker.</p>",
+  "timeline": [
+    {
+      "year": 2012,
+      "side": "start",
+      "title": "Beginning of everything",
+      "text": "<p>I don't clearly remember, but those days mig33 was in hype. I was in class 8. I was learning HTML,\nCSS and found JS since a year so, started new project to hold mig33 community and named LuMig33 and\nrebranded as HitMig33. It was just a static website build with inline css for mig33 app view.</p>"
+    },
+    {
+      "year": 2013,
+      "side": "end",
+      "title": "Found PHP and MySQL Database",
+      "text": "<p>Drag n Drop builders like blogspot, Dreamweaver were available but I always wanted full control. I\nwas full-time learner and programming in general was what I wanted at that time. Finding PHP and\nIt's easy DB connection boosted my interest in web development. Dynamic web pages and exploration of\nglobals, auth with session was kind of cool for me.</p>"
+    },
+    {
+      "year": 2014,
+      "side": "start",
+      "title": "Break",
+      "text": "<p>SLC was around corner and learning continued in background. My schooling completed at\n<strong>Ex-Servicemen Children Academy</strong>.</p>"
+    },
+    {
+      "year": 2015,
+      "side": "end",
+      "title": "Went Kathmandu to live a dream",
+      "text": "<p>Joined <strong>Kasthmandap College</strong> for +2. Worked on custom PHP framework to build social\nnetworking site. Pitched in class, found useful tips and tricks about product and marketing. Joined\nMicrosoft Student Partner Program. Found CodeIgniter PHP framework and started working as a\nfreelance contractor with few of internet friends as beginner full stack developer. Got my own very\nfirst client to develop product showcase site. Using Ubuntu with dual-boot and sublime-text.</p>"
+    },
+    {
+      "year": 2016,
+      "side": "start",
+      "title": "Science, Freelance, Teaching, full-time Job and College",
+      "text": "<p>Academic study was not fulfilling. Found Laravel and loved everything that was not available in CI.\nFound composer and git to be very helpful. Still taking projects as freelance developer. Started\nteaching for few months then joined <strong>Blue Muffin Studio</strong> as full-time full stack web\ndeveloper. Found WordPress and fall in love with it. Easy development with less effort. Experienced\noffice life and different software development process. I got to work on different projects with\ndifferent developers. Joined <strong>Ambition College</strong> for Bachelor in Computer Science and\nInformation Technology (B.Sc.CSIT) degree.</p>"
+    },
+    {
+      "year": 2017,
+      "side": "end",
+      "title": "College, Job, Freelance and more exploration of tech",
+      "text": "<p>Tried C, C++ in college. Completed GUI thin client chat application with C++ and Laravel backend\nserver. Found Angular, AngularJS and ReactJS. Angular was on hype and backed by google so picked it\nand completed serval projects using Angular. Worked on custom eCommerce project build on Laravel and\nAngular. Found React Native, Phonegap and Kotlin. Completed few sample projects with React Native,\nPhonegap and Kotlin. Found MongoDB and started using redis as cache server. Started using WHM, CDN,\nVPS, full page cache and lot others. Found knockoutJS and modified existing product. Found Magento 1\n& 2. Experienced Magento projects on job and freelance. Using Ubuntu and PhpStorm.</p>"
+    },
+    {
+      "year": 2018,
+      "side": "start",
+      "title": "Switched Job and continued exploration",
+      "text": "<p>Academic study was never fulfilling. Found python and it's fun. Continued digging PHP, MySQL,\nLaravel, WordPress, JavaScript, Angular, React Native. After 2 years of working, I took small break\nand joined <strong>Rillmark</strong> as full-time Laravel developer. Meet new people and got to work\non multi level marketing like product. Switched to <strong>Javra Software</strong> as Software\nEngineer and started working on heavily customized Magento2 EE (B2B). Found Flutter and started\ntweaking. Hopped into different linux distro.</p>"
+    },
+    {
+      "year": 2019,
+      "side": "end",
+      "title": "Javra Software and Magento2",
+      "text": "<p>Experienced Agile/Scrum Methodology, best practices & coding patterns, Magento2 Enterprise Edition\narchitecture, Custom Magento2 Erp Connector flow, Custom Magento2 PIM Connector flow, elasticsearch,\nvarnish & reverse proxy, load balancer, distributed computing, scaling strategies, bash automation,\ncontainerized development and super git flow for controlled deployment and development. Promoted to\nSenior Software Engineer. Experienced swagger, openAPI specification, graphQL, HTTP versions and\ncaching. Taking symfony5 and react pwa seriously. Hopped into different linux distro.</p>"
+    },
+    {
+      "year": 2020,
+      "side": "start",
+      "title": "Quarantine and continued exploration",
+      "text": "<p>Experienced CI/CD and better way of software development with different development tools. Found\nserverless, notebook, online vscode or editors, remote development flow, WSL2, WSL2 + docker for\nsoftware development. Working with Magento2 Venia PWA. Exploring symfony5 and bundle architecture.\nExploring microservice architecture and event sourcing for distributed system. Build few opensource\ndevelopment docker and github actions with <strong>ReadyMadeHost</strong>. Hopped into Arch, WSL2\nand using vscode + PhpStorm.</p>"
+    },
+    {
+      "year": 2021,
+      "side": "end",
+      "title": "College project and fresh code start",
+      "text": "<p>Exploring asynchronous PHP, coroutine and alternative PHP runtime. Completed final year college\nproject as Catalog Stickers with symfony5, magento2 and image processing with edge detection\nalgorithm written in python, used RabbitMQ for queue process, used GD library for image manipulation.\nStarted EveryWorkflow project with ReactJS, symfony and MongoDB. Using Ant design UI for frontend\ndevelopment, Symfony with lots of custom build bundles for backend development. Switched to\n<strong>Sastodeal</strong> as Tech Lead. Keeping eye on PHP8, Rust and Flutter. Hopped into Arch,\nWSL2 + GWSL and using vscode + Neovim + PhpStorm.</p>"
+    },
+    {
+      "year": 2022,
+      "side": "start",
+      "title": "Sastodeal and EveryWorkflow development",
+      "text": "<p>Magento2 EE Marketplace ecommerce development and maintenance. Exploring PHP, symfony and MongoDB\nintegration. Exploring multiple frontend development by sharing components. Exploring turborepo and\nsymfony encore with webpack. Found ansible and automated Arch with AwesomeWM complete setup and WSL2\nsetup with dot files. Exploration on docker swarm cluster and Kubernetes cluster for software\ndeployment. Found Rust actix web framework. Found SolidJS and liked it, due to its Fine-grained\nreactivity and no virtual DOM. Found Bun JS runtime. Found Svelte frontend framework which uses\ncompiler to directly generate minimal javascript code to ship. Keeping eye on PHP, SolidJS and Rust.\nHopped into Arch with DWM or AwesomeWM, Windows, MacOS and using Neovim + vscode.</p>"
+    },
+    {
+      "year": 2023,
+      "side": "end",
+      "title": "Collaboration and continued development",
+      "text": "<p>Development of everyworkflow platform. Separated frontend and backend projects for more headless\nexperience. Turborepo is used for frontend using which React ViteJS and NextJS apps are integrated\ntogether. Found Rust leptos frontend framework and using it for sample projects. Found HTMX and\nloved the idea of Hypertext as engine of application state. Found cargo-component, wasmtime,\nwasm-tools and JCO for nodejs WASM toolchain. Found Rust spin framework, it can run multiple\nlanguage projects as microservice with direct function call for inter communication bound by wit\nfiles, seems better than RPC, gRPC and tRPC. Switched to <strong>Aerion Technologies</strong> as\nSolutions Architect. Found RedwoodJS, has ReactJS in frontend, graphql and prisma in backend. Keeping\neye on JavaScript, HTMX and Rust. Hopped into Arch with AwesomeWM or Hyprland, Nix, Windows, MacOS,\nNeovim and using Codeium or Github Copilot.</p>"
+    },
+    {
+      "year": 2024,
+      "side": "start",
+      "title": "GenAI, Python, Javascript and Rust",
+      "text": "<p>Lots of rust in life, tera is incomplete, waiting for tera2, rust with mongodb ecosystem is\nnon-existing, love for sqlx, serde, actix and anyhow. After all these years, I wrote lots of python\nand it's still fun. Found OpenAI, self hosted LLM via ollama, hugging face transformers and Groq\nwith super high inference with their own custom made LPU. Meta's LLAMA is super cool and ChatGPT\nas well. Found LangChain, vector store & retrieval of information, RAG, Summarization, Translation,\nand Agents. ReAct is super cool but LLMs seems can't follow through complex tasks. With LangGraph,\nwe can control agents and supervise them in a state machine. RedwoodJS has a lot of potential as\nfull stack framework. ReactJS is still good for complex frontend interaction and HTMX seems good for\nmost of the tasks. Keeping eye on GenAI, Javascript and Rust. Hopped into Arch, Windows, MacOS,\nusing Neovim and sometimes with Github Copilot...</p>"
+    },
+    {
+      "year": 2025,
+      "side": "end",
+      "title": "LLM integration, local models and agent tooling",
+      "text": "<p>Lots of AI integration. Hosted models in Node and TypeScript services with a separate Python\nservice for model-heavy work, Prisma on PostgreSQL and Redis for queues. Found MCP and moved most\nof my own tools behind it. Mostly used local models for development. Built a multi-provider chat\napp with routing and streaming, wrapped in Tauri. Spent a lot of time inside an agentic harness.\nBun replaced Node in my own tooling. Designed multi-tenancy from the start: tenant-scoped data,\nplans, usage, scoped API keys and audit logs. Keeping eye on LLM, TypeScript and Bun. Hopped into\nArch, using Neovim and Cursor.</p>"
+    },
+    {
+      "year": 2026,
+      "side": "start",
+      "title": "HTMX, Bun, LLM agents and open models",
+      "text": "<p>Still ReactJS and TypeScript on the job, with Azure Functions on Node behind it and\nPostgreSQL, Prisma, Redis and Python services around it. Promoted to Principal Solutions Architect in\nJune. Personal work moved toward HTMX and server-rendered pages, Nunjucks, Tailwind 4 and Bun for\neverything. Shipped htmx-ui in October, components, build engine and scaffolder for HTMX, on npm\nunder MIT. LLM agents, context management, an open harness to run them in, open weight models.\nqwen3.5:9b for local development, tuning more for production. Found laravel-rs — Laravel\nwritten in Rust — and started following it closely. Keeping eye on HTMX, Bun, Rust and\nopen models. Hopped into Arch, using Neovim, Cursor and claude code.</p>"
+    }
+  ]
+}

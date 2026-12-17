@@ -1,0 +1,93 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Neovim as PDE · {{ super() }}{% endblock %}
+
+{% block content %}
+<article>
+  <header class="mb-8 border-b border-border pb-8">
+    <a href="/blog" class="btn btn-ghost btn-sm mb-4 -ml-3">← Back to blog</a>
+    <h1 class="text-3xl font-bold tracking-tight md:text-4xl">Neovim - PDE</h1>
+    <div class="mt-3 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+      <span>2023-02-22</span>
+      <span aria-hidden="true">·</span>
+      <span>4 min read</span>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-2">
+      <span class="badge badge-secondary">Editor</span>
+      <span class="badge badge-secondary">Linux</span>
+    </div>
+  </header>
+
+  <div class="prose max-w-none">
+    <p>I just love <strong>neovim</strong>.</p>
+
+    <h2>Where I come from?</h2>
+    <p>As a beginer windows user, obviously I have tried coding in <strong>Notepad</strong>. Then I used to use <strong>Notepad++</strong>. Then I found <strong>sublime-text</strong> and loved <strong>Monokai</strong> theme.</p>
+    <p>Then I started using <strong>Linux</strong> and <strong>Netbeans</strong> with its rich language support and slowness got me. Then I started using <strong>Jetbrains IDE</strong>, loved its features then came <strong>vscode</strong>. It changed the way I used to use text editor. With LSP, a simple editor got power of IDE. With remote development plugins, now it possible to SSH into remote server and use light clients with access to powerful servers. <strong>vscode</strong> with <strong>WSL2</strong> started everything then SSH came along. Then came quarantine, during those days I used to use old laptop as home lab server and working on remote machine was my everyday.</p>
+    <p>Jetbrains IDE was very slow to index my codebases but vscode was also slow. vscode also didn't had good support for <strong>PHP</strong> but with <strong>PHP Intelephense</strong> plugin, it is workable. I was missing one regulary used feature from Jetbrains IDE (ie Goto Implementation) in vscode with plugins. I mostly work on large codebases and there were numerious type of files, vscode was good for multiple language support. Each and every language had rich support, LSP was that good.</p>
+    <p>All these years, <strong>vim</strong> was under my nose as editor in server when I am using ssh in terminal I always had vim. Using vscode in client server and production server was no go due to node dependencies and <strong>vscode-server</strong> installation. Production server should be isolated and only http port should be opened. I have worked on some servers where one must ssh through various tunnels to finally getting into production.</p>
+
+    <h2>Why to configure neovim?</h2>
+    <p>I had to rethink about my code editor choice, then came <strong>neovim</strong> with lua script support, customization and plugins. All these years after moving from one primary editor to another and testing numerious editors, I knew what I wanted but configuring neovim exectly was so hard at first. I configured my neovim and was missing so many features that I used to get back to vscode at beginer days.</p>
+    <p>Then I found <strong>Lunarvim</strong> distro, neovim configuration was like magic. Everything is configured for you and most of keybinding are sane and workable. I still suggest beginer to use <strong>Lunarvim</strong> until you want or need to create your own config. It also uses separate neovim files dir living with your own neovim config. Then one can use both and keep configuring own config until one can migrate. It allows you to configure that you don't like about it and all updates are maintained by distro maintainers. I have use neovim for long time to see plugins deprecated and rise of suggestion for similar plugins, plugin manager changes and lots of LSP changes and updates. With preconfigured neovim distro, there comes numerious features that you use or don't use. And keybindings that you don't remember.</p>
+    <p>There is concept of <strong>Personal Development Environment (PDE)</strong>. And I got fond of it. Ultimately as I use my editor all the time to code my projects, it makes sense to code my editor as well or atlease configure it to my liking. I got my hand issues, typing issues and I am brust typer. So, I configured my neovim according to it.</p>
+
+    <h2>Neovim version manager</h2>
+    <ul>
+      <li>bob-bin</li>
+    </ul>
+
+    <h2>Package manager</h2>
+    <ul>
+      <li>lazy.nvim</li>
+    </ul>
+
+    <h2>Plugins</h2>
+    <ul>
+      <li>nvim-telescope/telescope.nvim</li>
+      <li>voldikss/vim-floaterm</li>
+      <li>nvim-treesitter/nvim-treesitter</li>
+      <li>theprimeagen/harpoon</li>
+      <li>mbbill/undotree</li>
+      <li>tpope/vim-fugitive</li>
+      <li>lewis6991/gitsigns.nvim</li>
+      <li>sindrets/diffview.nvim</li>
+      <li>VonHeikemen/lsp-zero.nvim</li>
+      <li>williamboman/mason.nvim</li>
+      <li>jose-elias-alvarez/null-ls.nvim</li>
+      <li>jayp0521/mason-null-ls.nvim</li>
+      <li>ray-x/lsp_signature.nvim</li>
+      <li>folke/troble.nvim</li>
+      <li>github/copilot.vim</li>
+      <li>mfussenegger/nvim-dap</li>
+      <li>rcarriga/nvim-dap-ui</li>
+      <li>numToStr/Comment.nvim</li>
+      <li>JoosepAlviste/nvim-ts-context-commentstring</li>
+      <li>windwp/nvim-autopairs</li>
+      <li>lukas-reineke/indent-blankline.nvim</li>
+      <li>tpope/vim-sleuth</li>
+      <li>folke/neodev.nvim</li>
+      <li>ellisonleao/glow.nvim</li>
+      <li>nvim-lualine/lualine.nvim</li>
+      <li>j-hui/fidget.nvim</li>
+      <li>folke/todo-comments.nvim</li>
+      <li>tpope/vim-dadbod</li>
+      <li>kristijanhusak/vim-dadbod-ui</li>
+      <li>tamago324/lir.nvim</li>
+      <li>folke/which-key.nvim</li>
+    </ul>
+
+    <h2>Themes</h2>
+    <ul>
+      <li>folke/tokyonight.nvim</li>
+      <li>rose-pine/neovim</li>
+      <li>catppuccin/nvim</li>
+    </ul>
+
+    <h2>Autocmd</h2>
+    <ul>
+      <li>highlight on yank</li>
+    </ul>
+  </div>
+</article>
+{% endblock %}
